@@ -1,0 +1,195 @@
+/* ===== Global ===== */
+.status-container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  font-family: "Poppins", sans-serif;
+}
+
+.title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* ===== Input Section ===== */
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.input-section input {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  width: 60%;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.input-section input:focus {
+  border-color: #2563eb;
+}
+
+.input-section button {
+  padding: 10px 16px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.input-section button:hover {
+  background-color: #1e40af;
+}
+
+/* ===== Loading & Error ===== */
+.loading {
+  text-align: center;
+  font-size: 15px;
+  color: #475569;
+}
+
+.error {
+  text-align: center;
+  color: #dc2626;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+/* ===== Status Card ===== */
+.status-card {
+  background-color: #f8fafc;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.complaint-id {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+.status-card p {
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #334155;
+}
+
+.status-card b {
+  color: #1e293b;
+}
+
+/* ===== Timeline ===== */
+.timeline {
+  margin-top: 20px;
+}
+
+.timeline ul {
+  list-style: none;
+  padding-left: 0;
+  position: relative;
+}
+
+.timeline ul::before {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  background: #cbd5e1;
+}
+
+.timeline li {
+  position: relative;
+  padding-left: 40px;
+  margin-bottom: 20px;
+}
+
+.timeline-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.dot {
+  position: absolute;
+  left: 6px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #94a3b8;
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px #94a3b8;
+}
+
+/* Status Colors */
+.dot.resolved {
+  background: #16a34a;
+  box-shadow: 0 0 0 2px #86efac;
+}
+
+.dot.rejected {
+  background: #dc2626;
+  box-shadow: 0 0 0 2px #fca5a5;
+}
+
+.dot.pending {
+  background: #eab308;
+  box-shadow: 0 0 0 2px #fde68a;
+}
+
+.status-text {
+  font-weight: 600;
+  font-size: 15px;
+  color: #1e293b;
+}
+
+.timestamp {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.comment {
+  font-size: 14px;
+  margin-top: 4px;
+  color: #334155;
+  background: #e2e8f0;
+  padding: 6px 10px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .input-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .input-section input {
+    width: 100%;
+  }
+
+  .timeline li {
+    padding-left: 35px;
+  }
+
+  .dot {
+    left: 0;
+  }
+}

@@ -1,0 +1,144 @@
+/* Container */
+.submit-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 40px;
+  background: linear-gradient(135deg, #ffffff, #f0f4ff);
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+/* Back Button */
+.back-button {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.back-button:hover {
+  color: #0078D4;
+}
+
+/* Heading */
+.submit-container h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* Labels */
+form label {
+  display: block;
+  margin-top: 25px;
+  font-weight: 600;
+  font-size: 16px;
+  color: #444;
+}
+
+/* Submission Type Buttons */
+.submission-type {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.submission-type button {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ccc;
+  background-color: #fff;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submission-type button.active {
+  background: linear-gradient(135deg, #0078D4, #005fa3);
+  color: #fff;
+  border-color: #0078D4;
+  box-shadow: 0 4px 10px rgba(0, 120, 212, 0.3);
+}
+
+/* Inputs and Textarea */
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #fff;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+  border-color: #0078D4;
+  outline: none;
+}
+
+/* Attachment Section */
+.attachment-upload {
+  margin-top: 15px;
+  background-color: #eef3fa;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px dashed #ccc;
+}
+
+.attachment-upload p {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.attachment-upload small {
+  display: block;
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.attachment-upload input[type="file"] {
+  margin-bottom: 10px;
+}
+
+.attachment-upload button {
+  padding: 10px 18px;
+  background-color: #0078D4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.attachment-upload button:hover {
+  background-color: #005fa3;
+}
+
+/* Submit Button */
+.submit-btn {
+  margin-top: 30px;
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #005fa3, #005fa3);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #005fa3, #005fa3);
+}
